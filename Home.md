@@ -2,4 +2,4 @@
 ## Installation and Usage Guide
 
 ### Table of Contents:
-Installation Guide
+[https://github.com/PlasmaRobotics2403/TBA-PythonAPI/wiki/Installation-Guide](Installation Guide)
