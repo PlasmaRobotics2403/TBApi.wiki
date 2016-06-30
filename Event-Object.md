@@ -3,6 +3,7 @@ The Event object includes all basic information about an event that TBA document
 ### Variables: 
 
 raw - Contains the raw json array that TBA returns to the api
+
 key - String containing the event ID
 website - String of event's url
 official - Boolean whether event is official or offseason, true if official
