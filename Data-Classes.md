@@ -6,6 +6,7 @@ Jump To:
 * [Raw Data](#raw-data)
 * [TBATeam](#tbateam)
 * [TBAEvent](#tbaevent)
+* [TBAEventStats](#tbaeventstats)
 
 ##Raw Data
 Users can gather the raw data provided by The Blue Alliance API by simply calling `StandardObject.raw`.  This will return the raw dictionaries gathered when parsing the JSON returned by the API.
@@ -116,6 +117,23 @@ This class defines an FRC Event and the associated data.
 `TBAEvent.alliances`
 * If TBA has alliance selection data for this event, this contains a JSON array of the alliances.  Alliance Data is practically nonexistent pre-2010. The captain is the first team, followed by their picks, in order.  This is not parsed any further.
 
+##TBAEventStats
+This class defines the statistics of a given FRC Event.  The contents are variable, so it is worth checking manually whether the following attributes actually exist when requesting them from the Standard Object.  Because it's not really standard.
+
+`TBAEventStats.raw`
+* Raw Data Provided when parsing JSON returned by the API
+
+`TBAEventStats.opr`
+* A `TBAEventStatsCategory` Object containing OPR Stats for a given event, if data exists. Else, attribute will not exist.
+
+`TBAEventStats.ccwm`
+* A `TBAEventStatsCategory` Object containing CCWM Stats for a given event, if data exists. Else, attribute will not exist.
+
+`TBAEventStats.dpr`
+* A `TBAEventStatsCategory` Object containing DPR Stats for a given event, if data exists. Else, attribute will not exist.
+
+`TBAEventStats.year_specific`
+* Raw JSON dictionaries, containing the specific event stats for a given year.  This attribute is not well documented, because it's contents are literally different for every single year, and sometimes on a per event basis as well.  It is recommended that you heavily explore the contents of this attribute before attempting to use it for anything vital.
 ***
 
 Documentation is slow and takes a lot of time.  Sorry that it is not already done.  Lol
