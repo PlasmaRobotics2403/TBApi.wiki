@@ -130,10 +130,14 @@ This class defines the statistics of a given FRC Event.  The contents are variab
 * A `TBAEventStatsCategory` Object containing CCWM Stats for a given event, if data exists. Else, attribute will not exist.
 
 `TBAEventStats.dpr`
-* A `TBAEventStatsCategory` Object containing DPR Stats for a given event, if data exists. Else, attribute will not exist.
+* A [`TBAEventStatsCategory`](#tbaeventstatscategory) Object containing DPR Stats for a given event, if data exists. Else, attribute will not exist.
 
 `TBAEventStats.year_specific`
 * Raw JSON dictionaries, containing the specific event stats for a given year.  This attribute is not well documented, because it's contents are literally different for every single year, and sometimes on a per event basis as well.  It is recommended that you heavily explore the contents of this attribute before attempting to use it for anything vital.
+
+##TBAEventStatsCategory
+The younger step-child's accidental son of Data Classes.
+
 ***
 
 Documentation is slow and takes a lot of time.  Sorry that it is not already done.  Lol
