@@ -5,3 +5,22 @@ Each of the methods provided through a `TBAParser` Object will return a standard
 ##Raw Data
 Users can gather the raw data provided by The Blue Alliance API by simply calling `StandardObject.raw`.  This will return the raw dictionaries gathered when parsing the JSON returned by the API.
 
+##TBATeam
+This Class defines an FRC Team and provides it's standard information.
+
+`TBATeam.raw`
+* Raw Data Provided when parsing JSON returned by the API
+
+`TBATeam.name`
+* The "name" of the team, usually made up of it's sponsors.  To get the name which the team will commonly go by, call `TBATeam.nickname`
+
+`TBATeam.nickname`
+* The "nickname" of the team, and the name with which the team will commonly go by
+* Alias: `TBATeam.name`
+
+`TBATeam.team_number`
+* The team number used to identify this team.  While this is often used to get the team object, it can be useful when dealing with large lists of teams.
+* Alias: `TBATeam.number`
+
+`TBATeam.website`
+* The Team Website set by the team in _**FIRST**_'s Databases.
