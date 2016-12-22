@@ -54,6 +54,8 @@ This Class defines an FRC Team and provides it's standard information.
 * The Team Website set by the team in _FIRST_'s Databases.
 
 ##TBAEvent
+This class defines an FRC Event and the associated data.
+
 `TBAEvent.raw`
 * Raw Data Provided when parsing JSON returned by the API
 
