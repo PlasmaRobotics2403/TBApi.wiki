@@ -32,17 +32,17 @@ This Class defines an FRC Team and provides it's standard information.
 * The key used to gather information about FRC Teams through the API.  In the form of `frc0000` where `0000` is the team number with no leading zeros (aka `frc2`, `frc254` or `frc2403`).
 
 `TBATeam.locality`
-* The City of the team derived from parsing the address registered with _**FIRST**_ by TBA.
+* The City of the team derived from parsing the address registered with _FIRST_ by TBA.
 
 `TBATeam.region`
-* The State of the team derived from parsing the address registered with _**FIRST**_ by TBA.
+* The State of the team derived from parsing the address registered with _FIRST_ by TBA.
 
 `TBATeam.country_name`
-* The Country of the team derived from parsing the address registered with _**FIRST**_ by TBA.
+* The Country of the team derived from parsing the address registered with _FIRST_ by TBA.
 * This key main gain an alias in the future, but currently one must call the full `TBATeam.country_name`
 
 `TBATeam.location`
-* The Long form address that includes city, state, ZIP code, and country as provided by _**FIRST**_.
+* The Long form address that includes city, state, ZIP code, and country as provided by _FIRST_.
 
 `TBATeam.rookie_year`
 * The first competition season in which the team participated.
@@ -51,65 +51,69 @@ This Class defines an FRC Team and provides it's standard information.
 * The Team's motto.
 
 `TBATeam.website`
-* The Team Website set by the team in _**FIRST**_'s Databases.
+* The Team Website set by the team in _FIRST_'s Databases.
 
 ##TBAEvent
 `TBAEvent.raw`
-* Documentation coming soon.  Thanks for understanding
+* Raw Data Provided when parsing JSON returned by the API
 
 `TBAEvent.key`
-* Documentation coming soon.  Thanks for understanding
+* TBA event key with the format `yyyy[EVENT_CODE]`, where `yyyy` is the year, and `EVENT_CODE` is the [event code](https://docs.google.com/spreadsheet/ccc?key=0ApRO2Yzh2z01dExFZEdieV9WdTJsZ25HSWI3VUxsWGc) of the event.
 
 `TBAEvent.event_code`
-* Documentation coming soon.  Thanks for understanding
+* The [Event Code](https://docs.google.com/spreadsheet/ccc?key=0ApRO2Yzh2z01dExFZEdieV9WdTJsZ25HSWI3VUxsWGc) for the given event.  Similar to `TBAEvent.key` without the year, and as such it may be the same _or_ different between years.
 
 `TBAEvent.name`
-* Documentation coming soon.  Thanks for understanding
+* Official name of event on record either provided by _FIRST_ or organizers of offseason event.
 
 `TBAEvent.short_name`
-* Documentation coming soon.  Thanks for understanding
+* `TBAEvent.name` but doesn't include event specifiers, such as `Regional` or `District`. May be null, because data is not 100% standardized.
 
 `TBAEvent.official`
-* Documentation coming soon.  Thanks for understanding
+* (string: `true` / `false`) Whether this event used the official FMS.
 
 `TBAEvent.start_date`
-* Documentation coming soon.  Thanks for understanding
+* The starting date of the event.  Pretty self explanatory.
 
 `TBAEvent.end_date`
-* Documentation coming soon.  Thanks for understanding
+* The ending date of the event.  Pretty self explanatory.
 
 `TBAEvent.year`
-* Documentation coming soon.  Thanks for understanding
+* The year in which the event takes place.
 
 `TBAEvent.timezone`
-* Documentation coming soon.  Thanks for understanding
+* The timezone in which the event takes place.  Useful for clock manipulation of standard event times.
 
 `TBAEvent.location`
-* Documentation coming soon.  Thanks for understanding
+* Long form address that includes city, and state provided by _FIRST_
 
 `TBAEvent.venue_address`
-* Documentation coming soon.  Thanks for understanding
+* Address of the event's venue, if available. Line breaks (`\n`) included.
 
 `TBAEvent.event_type`
-* Documentation coming soon.  Thanks for understanding
+* An [integer](https://github.com/the-blue-alliance/the-blue-alliance/blob/master/consts/event_type.py#L2) that represents the event type as a constant.
 
 `TBAEvent.event_type_string`
-* Documentation coming soon.  Thanks for understanding
+* A [human readable string](https://github.com/the-blue-alliance/the-blue-alliance/blob/master/consts/event_type.py#L11) that defines the event type.
 
 `TBAEvent.event_district`
-* Documentation coming soon.  Thanks for understanding
+* An [integer](https://github.com/the-blue-alliance/the-blue-alliance/blob/master/consts/district_type.py#L6) that represents the event district as a constant.
 
 `TBAEvent.event_district_string`
-* Documentation coming soon.  Thanks for understanding
+* A [human readable string](https://github.com/the-blue-alliance/the-blue-alliance/blob/master/consts/district_type.py#L14) that defines the event's district.
 
 `TBAEvent.website`
-* Documentation coming soon.  Thanks for understanding
+* The event's website, if any.
 
 `TBAEvent.facebook_eid`
-* Documentation coming soon.  Thanks for understanding
+* Facebook.  I just know this shows up occasionally when gathering data, so here it is.
 
 `TBAEvent.webcast`
-* Documentation coming soon.  Thanks for understanding
+* If the event has webcast data associated with it, this contains JSON data of the streams.  This JSON is not parsed any further, because it is nowhere near standardized
 
 `TBAEvent.alliances`
-* Documentation coming soon.  Thanks for understanding
+* If TBA has alliance selection data for this event, this contains a JSON array of the alliances.  Alliance Data is practically nonexistent pre-2010. The captain is the first team, followed by their picks, in order.  This is not parsed any further.
+
+***
+
+Documentation is slow and takes a lot of time.  Sorry that it is not already done.  Lol
