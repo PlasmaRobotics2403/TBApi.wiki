@@ -20,7 +20,30 @@ This Class defines an FRC Team and provides it's standard information.
 
 `TBATeam.team_number`
 * The team number used to identify this team.  While this is often used to get the team object, it can be useful when dealing with large lists of teams.
+* This is also different from the team_key used directly when gathering team information.  This key can be accessed through `TBATeam.key`
 * Alias: `TBATeam.number`
+
+`TBATeam.key`
+* The key used to gather information about FRC Teams through the API.  In the form of `frc0000` where `0000` is the team number with no leading zeros (aka `frc2`, `frc254` or `frc2403`).
+
+`TBATeam.locality`
+* The City of the team derived from parsing the address registered with FIRST by TBA.
+
+`TBATeam.region`
+* The State of the team derived from parsing the address registered with FIRST by TBA.
+
+`TBATeam.country_name`
+* The Country of the team derived from parsing the address registered with FIRST by TBA.
+* This key main gain an alias in the future, but currently one must call the full `TBATeam.country_name`
+
+`TBATeam.location`
+* The Long form address that includes city, state, ZIP code, and country as provided by FIRST.
+
+`TBATeam.rookie_year`
+* The first competition season in which the team participated.
+
+`TBATeam.motto`
+* The Team's motto.
 
 `TBATeam.website`
 * The Team Website set by the team in _**FIRST**_'s Databases.
