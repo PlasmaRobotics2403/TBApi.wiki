@@ -54,3 +54,62 @@ This Class defines an FRC Team and provides it's standard information.
 * The Team Website set by the team in _**FIRST**_'s Databases.
 
 ##TBAEvent
+`TBAEvent.raw`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.key`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.event_code`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.name`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.short_name`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.official`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.start_date`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.end_date`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.year`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.timezone`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.location`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.venue_address`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.event_type`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.event_type_string`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.event_district`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.event_district_string`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.website`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.facebook_eid`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.webcast`
+* Documentation coming soon.  Thanks for understanding
+
+`TBAEvent.alliances`
+* Documentation coming soon.  Thanks for understanding
