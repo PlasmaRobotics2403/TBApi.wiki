@@ -32,17 +32,17 @@ This Class defines an FRC Team and provides it's standard information.
 * The key used to gather information about FRC Teams through the API.  In the form of `frc0000` where `0000` is the team number with no leading zeros (aka `frc2`, `frc254` or `frc2403`).
 
 `TBATeam.locality`
-* The City of the team derived from parsing the address registered with FIRST by TBA.
+* The City of the team derived from parsing the address registered with _**FIRST**_ by TBA.
 
 `TBATeam.region`
-* The State of the team derived from parsing the address registered with FIRST by TBA.
+* The State of the team derived from parsing the address registered with _**FIRST**_ by TBA.
 
 `TBATeam.country_name`
-* The Country of the team derived from parsing the address registered with FIRST by TBA.
+* The Country of the team derived from parsing the address registered with _**FIRST**_ by TBA.
 * This key main gain an alias in the future, but currently one must call the full `TBATeam.country_name`
 
 `TBATeam.location`
-* The Long form address that includes city, state, ZIP code, and country as provided by FIRST.
+* The Long form address that includes city, state, ZIP code, and country as provided by _**FIRST**_.
 
 `TBATeam.rookie_year`
 * The first competition season in which the team participated.
