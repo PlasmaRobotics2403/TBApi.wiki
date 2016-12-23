@@ -136,7 +136,15 @@ This class defines the statistics of a given FRC Event.  The contents are variab
 * Raw JSON dictionaries, containing the specific event stats for a given year.  This attribute is not well documented, because it's contents are literally different for every single year, and sometimes on a per event basis as well.  It is recommended that you heavily explore the contents of this attribute before attempting to use it for anything vital.
 
 ##TBAEventStatsCategory
-The younger step-child's accidental son of Data Classes.
+This class defines the event statistics for a specific event statistics category _(aka OPR, DPR, etc.)_
+
+`TBAEventStatsCategory.raw`
+* Raw Data Provided when parsing JSON returned by the API
+
+`TBAEventStatsCategory.get_team(team)` _(method)_
+* `team` can either be a raw team number, either as an integer or a string, or an actual team key in the format `frc0000` as described above
+* gets the individual statistic value for the given `TBAEventStatsCategory` for the provided team.
+* does not poll the API, so can be locally spammed without spamming the API, as long as the same [`TBAEventStatsCategory`](#tbaeventstatscategory) or [`TBAEventStats`](#tbaeventstats) objects are used.
 
 ***
 
