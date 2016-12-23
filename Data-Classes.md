@@ -188,11 +188,36 @@ This class loosely defines the data returned by [`TBAEventRankings`](#tbaeventra
 ##TBADistrictPoints
 This class defines the district points for a given FRC Event.
 
+`TBADistrictPoints.raw`
+* Raw Data Provided when parsing JSON returned by the API.
+
+`TBADistrictPoints.points`
+* The Raw Points array used to calculate individual team points in `TBADistrictPoints.get_team()`.  This is not an array of [`TBADistrictPointsTeam`](#tbadistrictpointsteam) objects.
+
+`TBADistrictPoints.get_team(team_number)` _(method)_
+* `team_number` is a string or integer containing a team's official team number as provided by _FIRST_.
+* Gets the [`TBADistrictPointsTeam`](#tbadistrictpointsteam) object for a given team.
+
 ##TBADistrictPointsTeam
 This class defines the individual district points for a given team, as calculated by a [`TBADistrictPoints`](#tbadistrictpoints) object.
 
 `TBADistrictPointsTeam.raw`
 * Raw Data Provided when parsing JSON returned by the API.
+
+`TBADistrictPointsTeam.total`
+* The total district point value for the given team.
+
+`TBADistrictPointsTeam.alliance_points`
+* The amount of district points gained based on alliances.
+
+`TBADistrictPointsTeam.award_points`
+* The amount of district points gained through winning awards.
+
+`TBADistrictPointsTeam.qual_points`
+* The amount of district points gained in qualification rounds.
+
+`TBADistrictPointsTeam.elim_points`
+* The amount of district points gained in elimination rounds.
 
 ##TBAMatch
 This class defines an individual match at an FRC Event.
