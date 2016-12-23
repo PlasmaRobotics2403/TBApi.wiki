@@ -144,7 +144,7 @@ This class defines the event statistics for a specific event statistics category
 
 `TBAEventStatsCategory.get_team(team)` _(method)_
 * `team` can either be a raw team number, either as an integer or a string, or an actual team key in the format `frc0000` as described above
-* gets the individual statistic value for the given `TBAEventStatsCategory` for the provided team.
+* gets the individual statistic value for the given [`TBAEventStatsCategory`](#tbaeventstatscategory) for the provided team.
 * does not poll the API, so can be locally spammed without spamming the API, as long as the same [`TBAEventStatsCategory`](#tbaeventstatscategory) or [`TBAEventStats`](#tbaeventstats) objects are used.
 
 ***
