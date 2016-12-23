@@ -1,8 +1,8 @@
 TBApi supports 6 major and 7 minor data classes, allowing users to pull information from The Blue Alliance API.  The 6 major data classes are build directly based off of the 6 standard models available in [The Blue Alliance API Documentation](https://www.thebluealliance.com/apidocs).  The minor data classes exist due to non-standardized information between FRC Seasons, or non-standardized ways in which data is returned between different events or years through TBA.
 
-Each of the methods provided through a `TBAParser` Object will return a standard object or list of standard objects based off of these 13 data classes.  The sub-attributes of these data classes can be found in Class-level documentation below.
+Each of the methods provided through a `TBAParser` Object will return a standard object or list of standard objects based off of these 13 data classes.  The sub-attributes of these data classes can be found in Class-level documentation below
 
-Jump To:
+**Jump To**:
 * [Raw Data](#raw-data)
 * [TBATeam](#tbateam)
 * [TBAEvent](#tbaevent)
@@ -191,20 +191,38 @@ This class defines the district points for a given FRC Event.
 ##TBADistrictPointsTeam
 This class defines the individual district points for a given team, as calculated by a [`TBADistrictPoints`](#tbadistrictpoints) object.
 
+`TBADistrictPointsTeam.raw`
+* Raw Data Provided when parsing JSON returned by the API.
+
 ##TBAMatch
 This class defines an individual match at an FRC Event.
+
+`TBAMatch.raw`
+* Raw Data Provided when parsing JSON returned by the API.
 
 ##TBAAward
 This class defines in individual award given at an FRC Event.
 
+`TBAAward.raw`
+* Raw Data Provided when parsing JSON returned by the API.
+
 ##TBAMedia
 This class defines an individual piece of media as uploaded to The Blue Alliance.
+
+`TBAMedia.raw`
+* Raw Data Provided when parsing JSON returned by the API.
 
 ##TBARobotGroup
 This class defines a group of `TBARobot` objects.
 
+`TBARobotGroup.raw`
+* Raw Data Provided when parsing JSON returned by the API.
+
 ##TBARobot
 This class defines an individual FRC Robot and it's associated data.
+
+`TBARobot.raw`
+* Raw Data Provided when parsing JSON returned by the API.
 
 ***
 
