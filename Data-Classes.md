@@ -172,8 +172,11 @@ This class loosely defines the data returned by [`TBAEventRankings`](#tbaeventra
 `TBAEventTeamRank.raw`
 * Raw Data Provided when parsing JSON returned by the API.  Data corresponds to the keys in `TBAEventTeamRank.keys`.
 
+`TBAEventTeamRank.team_number`
+* The Team Number associated with the Ranking Data.
 
-
+`TBAEventTeamRank.rank`
+* The rank of the team associated with the Ranking Data.
 ***
 
 Documentation is slow and takes a lot of time.  Sorry that it is not already done.  Lol
