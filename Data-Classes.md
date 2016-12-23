@@ -185,7 +185,26 @@ This class loosely defines the data returned by [`TBAEventRankings`](#tbaeventra
 `TBAEventTeamRank.rank`
 * The rank of the team associated with the Ranking Data.
 
-##
+##TBADistrictPoints
+This class defines the district points for a given FRC Event.
+
+##TBADistrictPointsTeam
+This class defines the individual district points for a given team, as calculated by a [`TBADistrictPoints`](#tbadistrictpoints) object.
+
+##TBAMatch
+This class defines an individual match at an FRC Event.
+
+##TBAAward
+This class defines in individual award given at an FRC Event.
+
+##TBAMedia
+This class defines an individual piece of media as uploaded to The Blue Alliance.
+
+##TBARobotGroup
+This class defines a group of `TBARobot` objects.
+
+##TBARobot
+This class defines an individual FRC Robot and it's associated data.
 
 ***
 
