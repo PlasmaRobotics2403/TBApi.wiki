@@ -8,6 +8,7 @@ Jump To:
 * [TBAEvent](#tbaevent)
 * [TBAEventStats](#tbaeventstats)
 * [TBAEventStatsCategory](#tbaeventstatscategory)
+* [TBAEventRankings](#tbaeventrankings)
 
 ##Raw Data
 Users can gather the raw data provided by The Blue Alliance API by simply calling `StandardObject.raw`.  This will return the raw dictionaries gathered when parsing the JSON returned by the API.
@@ -16,7 +17,7 @@ Users can gather the raw data provided by The Blue Alliance API by simply callin
 This Class defines an FRC Team and provides it's standard information.
 
 `TBATeam.raw`
-* Raw Data Provided when parsing JSON returned by the API
+* Raw Data Provided when parsing JSON returned by the API.
 
 `TBATeam.name`
 * The "name" of the team, usually made up of it's sponsors.  To get the name which the team will commonly go by, call `TBATeam.nickname`
@@ -59,7 +60,7 @@ This Class defines an FRC Team and provides it's standard information.
 This class defines an FRC Event and the associated data.
 
 `TBAEvent.raw`
-* Raw Data Provided when parsing JSON returned by the API
+* Raw Data Provided when parsing JSON returned by the API.
 
 `TBAEvent.key`
 * TBA event key with the format `yyyy[EVENT_CODE]`, where `yyyy` is the year, and `EVENT_CODE` is the [event code](https://docs.google.com/spreadsheet/ccc?key=0ApRO2Yzh2z01dExFZEdieV9WdTJsZ25HSWI3VUxsWGc) of the event.
@@ -113,7 +114,7 @@ This class defines an FRC Event and the associated data.
 * Facebook.  I just know this shows up occasionally when gathering data, so here it is.
 
 `TBAEvent.webcast`
-* If the event has webcast data associated with it, this contains JSON data of the streams.  This JSON is not parsed any further, because it is nowhere near standardized
+* If the event has webcast data associated with it, this contains JSON data of the streams.  This JSON is not parsed any further, because it is nowhere near standardized.
 
 `TBAEvent.alliances`
 * If TBA has alliance selection data for this event, this contains a JSON array of the alliances.  Alliance Data is practically nonexistent pre-2010. The captain is the first team, followed by their picks, in order.  This is not parsed any further.
@@ -122,7 +123,7 @@ This class defines an FRC Event and the associated data.
 This class defines the statistics of a given FRC Event.  The contents are variable, so it is worth checking manually whether the following attributes actually exist when requesting them from the Standard Object.  Because it's not really standard.
 
 `TBAEventStats.raw`
-* Raw Data Provided when parsing JSON returned by the API
+* Raw Data Provided when parsing JSON returned by the API.
 
 `TBAEventStats.opr`
 * A `TBAEventStatsCategory` Object containing OPR Stats for a given event, if data exists. Else, attribute will not exist.
@@ -137,15 +138,29 @@ This class defines the statistics of a given FRC Event.  The contents are variab
 * Raw JSON dictionaries, containing the specific event stats for a given year.  This attribute is not well documented, because it's contents are literally different for every single year, and sometimes on a per event basis as well.  It is recommended that you heavily explore the contents of this attribute before attempting to use it for anything vital.
 
 ##TBAEventStatsCategory
-This class defines the event statistics for a specific event statistics category _(aka OPR, DPR, etc.)_
+This class defines the event statistics for a specific event statistics category _(aka OPR, DPR, etc.)._
 
 `TBAEventStatsCategory.raw`
-* Raw Data Provided when parsing JSON returned by the API
+* Raw Data Provided when parsing JSON returned by the API.
 
 `TBAEventStatsCategory.get_team(team)` _(method)_
-* `team` can either be a raw team number, either as an integer or a string, or an actual team key in the format `frc0000` as described above
+* `team` can either be a raw team number, either as an integer or a string, or an actual team key in the format `frc0000` as described above.
 * gets the individual statistic value for the given [`TBAEventStatsCategory`](#tbaeventstatscategory) for the provided team.
 * does not poll the API, so can be locally spammed without spamming the API, as long as the same [`TBAEventStatsCategory`](#tbaeventstatscategory) or [`TBAEventStats`](#tbaeventstats) objects are used.
+
+##TBAEventRankings
+This class defines the rankings for a given FRC event.
+
+`TBAEventRankings.raw`
+* Raw Data Provided when parsing JSON returned by the API.
+
+`TBAEventRankings.get_rank(rank)` _(method)_
+* `rank` is a string or integer containing the desired rank number.
+* Pulls the [`TBAEventTeamRank`](#tbaeventteamrank) object for a given `rank`.
+
+`TBAEventRankings.get_rank_by_team(team)` _(method)_
+* `team` can either be a raw team number, either as an integer or a string, or an actual team key in the format `frc0000` as described above.
+* Pulls the [`TBAEventTeamRank`](#tbaeventteamrank) object for a given rank number.
 
 ***
 
