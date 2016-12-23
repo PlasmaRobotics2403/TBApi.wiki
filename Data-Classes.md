@@ -164,7 +164,15 @@ This class defines the rankings for a given FRC event.
 * Pulls the [`TBAEventTeamRank`](#tbaeventteamrank) object for a given rank number.
 
 ##TBAEventTeamRank
-This class loosely defines the data returned 
+This class loosely defines the data returned by [`TBAEventRankings`](#tbaeventrankings) methods.
+
+`TBAEventTeamRank.keys`
+* A list of keys which correspond to the data returned by `TBAEventTeamRank.raw`.
+
+`TBAEventTeamRank.raw`
+* Raw Data Provided when parsing JSON returned by the API.  Data corresponds to the keys in `TBAEventTeamRank.keys`.
+
+
 
 ***
 
