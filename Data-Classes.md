@@ -7,6 +7,7 @@ Jump To:
 * [TBATeam](#tbateam)
 * [TBAEvent](#tbaevent)
 * [TBAEventStats](#tbaeventstats)
+* [TBAEventStatsCategory](#tbaeventstatscategory)
 
 ##Raw Data
 Users can gather the raw data provided by The Blue Alliance API by simply calling `StandardObject.raw`.  This will return the raw dictionaries gathered when parsing the JSON returned by the API.
