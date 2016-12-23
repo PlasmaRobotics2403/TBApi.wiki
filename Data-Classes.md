@@ -225,6 +225,40 @@ This class defines an individual match at an FRC Event.
 `TBAMatch.raw`
 * Raw Data Provided when parsing JSON returned by the API.
 
+`TBAMatch.key`
+* Match Key for the given Match.
+* Format: `yyyy[EVENT_CODE]_[COMP_LEVEL]m[MATCH_NUMBER]` _with possible set_number appended to end_.
+
+`TBAMatch.event_key`
+* Event Key for the event at which the given match took place.
+
+`TBAMatch.match_number`
+* The match number of the given match in the current competition level _(`TBAMatch.comp_level`)_.
+
+`TBAMatch.set_number`
+* The set number in a series of matches where more than one match is required in the match series.
+* Ex: 2010sc_qf1m2, would be match 2 in quarter finals 1.
+
+`TBAMatch.comp_level`
+* The competition level the given match was played at.  Ex: qm, ef, qf, sf, f.
+
+`TBAMatch.alliances`
+* The Alliances that participated in the given match.
+
+`TBAMatch.score_breakdown`
+* The score breakdown for the match's alliances.
+
+`TBAMatch.time`
+* The UNIX timestamp of match time, as taken from the published schedule.
+
+`TBAMatch.time_string`
+* Human Readable Time string for the given match, as published on the official schedule.
+* Of course, this may or may not be accurate, as events often run ahead or behind schedule.
+
+`TBAMatch.videos`
+* A JSON array of videos associated with the given match.
+* These are currently **not** [`TBAMedia`](#tbamedia) objects, so it is recommended to explore the format before using them in production.
+
 ##TBAAward
 This class defines in individual award given at an FRC Event.
 
