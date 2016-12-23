@@ -9,6 +9,7 @@ Jump To:
 * [TBAEventStats](#tbaeventstats)
 * [TBAEventStatsCategory](#tbaeventstatscategory)
 * [TBAEventRankings](#tbaeventrankings)
+* [TBAEventTeamRank](#tbaeventteamrank)
 
 ##Raw Data
 Users can gather the raw data provided by The Blue Alliance API by simply calling `StandardObject.raw`.  This will return the raw dictionaries gathered when parsing the JSON returned by the API.
@@ -42,7 +43,7 @@ This Class defines an FRC Team and provides it's standard information.
 
 `TBATeam.country_name`
 * The Country of the team derived from parsing the address registered with _FIRST_ by TBA.
-* This key main gain an alias in the future, but currently one must call the full `TBATeam.country_name`
+* Alias: `TBATeam.country'
 
 `TBATeam.location`
 * The Long form address that includes city, state, ZIP code, and country as provided by _FIRST_.
@@ -161,6 +162,9 @@ This class defines the rankings for a given FRC event.
 `TBAEventRankings.get_rank_by_team(team)` _(method)_
 * `team` can either be a raw team number, either as an integer or a string, or an actual team key in the format `frc0000` as described above.
 * Pulls the [`TBAEventTeamRank`](#tbaeventteamrank) object for a given rank number.
+
+##TBAEventTeamRank
+This class loosely defines the data returned 
 
 ***
 
