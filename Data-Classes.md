@@ -18,10 +18,10 @@ Each of the methods provided through a `TBAParser` Object will return a standard
 * [TBARobotGroup](#tbarobotgroup)
 * [TBARobot](#tbarobot)
 
-##Raw Data
+## Raw Data
 Users can gather the raw data provided by The Blue Alliance API by simply calling `StandardObject.raw`.  This will return the raw dictionaries gathered when parsing the JSON returned by the API.
 
-##TBATeam
+## TBATeam
 This Class defines an FRC Team and provides it's standard information.
 
 `TBATeam.raw`
@@ -64,7 +64,7 @@ This Class defines an FRC Team and provides it's standard information.
 `TBATeam.website`
 * The Team Website set by the team in _FIRST_'s Databases.
 
-##TBAEvent
+## TBAEvent
 This class defines an FRC Event and the associated data.
 
 `TBAEvent.raw`
@@ -127,7 +127,7 @@ This class defines an FRC Event and the associated data.
 `TBAEvent.alliances`
 * If TBA has alliance selection data for this event, this contains a JSON array of the alliances.  Alliance Data is practically nonexistent pre-2010. The captain is the first team, followed by their picks, in order.  This is not parsed any further.
 
-##TBAEventStats
+## TBAEventStats
 This class defines the statistics of a given FRC Event.  The contents are variable, so it is worth checking manually whether the following attributes actually exist when requesting them from the Standard Object.  Because it's not really standard.
 
 `TBAEventStats.raw`
@@ -145,7 +145,7 @@ This class defines the statistics of a given FRC Event.  The contents are variab
 `TBAEventStats.year_specific`
 * Raw JSON dictionaries, containing the specific event stats for a given year.  This attribute is not well documented, because it's contents are literally different for every single year, and sometimes on a per event basis as well.  It is recommended that you heavily explore the contents of this attribute before attempting to use it for anything vital.
 
-##TBAEventStatsCategory
+## TBAEventStatsCategory
 This class defines the event statistics for a specific event statistics category _(aka OPR, DPR, etc.)._
 
 `TBAEventStatsCategory.raw`
@@ -156,7 +156,7 @@ This class defines the event statistics for a specific event statistics category
 * gets the individual statistic value for the given [`TBAEventStatsCategory`](#tbaeventstatscategory) for the provided team.
 * does not poll the API, so can be locally spammed without spamming the API, as long as the same [`TBAEventStatsCategory`](#tbaeventstatscategory) or [`TBAEventStats`](#tbaeventstats) objects are used.
 
-##TBAEventRankings
+## TBAEventRankings
 This class defines the rankings for a given FRC event.
 
 `TBAEventRankings.raw`
@@ -170,7 +170,7 @@ This class defines the rankings for a given FRC event.
 * `team` can either be a raw team number, either as an integer or a string, or an actual team key in the format `frc0000` as described above.
 * Pulls the [`TBAEventTeamRank`](#tbaeventteamrank) object for a given rank number.
 
-##TBAEventTeamRank
+## TBAEventTeamRank
 This class loosely defines the data returned by [`TBAEventRankings`](#tbaeventrankings) methods.
 
 `TBAEventTeamRank.keys`
@@ -185,7 +185,7 @@ This class loosely defines the data returned by [`TBAEventRankings`](#tbaeventra
 `TBAEventTeamRank.rank`
 * The rank of the team associated with the Ranking Data.
 
-##TBADistrictPoints
+## TBADistrictPoints
 This class defines the district points for a given FRC Event.
 
 `TBADistrictPoints.raw`
@@ -198,7 +198,7 @@ This class defines the district points for a given FRC Event.
 * `team_number` is a string or integer containing a team's official team number as provided by _FIRST_.
 * Gets the [`TBADistrictPointsTeam`](#tbadistrictpointsteam) object for a given team.
 
-##TBADistrictPointsTeam
+## TBADistrictPointsTeam
 This class defines the individual district points for a given team, as calculated by a [`TBADistrictPoints`](#tbadistrictpoints) object.
 
 `TBADistrictPointsTeam.raw`
@@ -219,7 +219,7 @@ This class defines the individual district points for a given team, as calculate
 `TBADistrictPointsTeam.elim_points`
 * The amount of district points gained in elimination rounds.
 
-##TBAMatch
+## TBAMatch
 This class defines an individual match at an FRC Event.
 
 `TBAMatch.raw`
@@ -259,25 +259,25 @@ This class defines an individual match at an FRC Event.
 * A JSON array of videos associated with the given match.
 * These are currently **not** [`TBAMedia`](#tbamedia) objects, so it is recommended to explore the format before using them in production.
 
-##TBAAward
+## TBAAward
 This class defines in individual award given at an FRC Event.
 
 `TBAAward.raw`
 * Raw Data Provided when parsing JSON returned by the API.
 
-##TBAMedia
+## TBAMedia
 This class defines an individual piece of media as uploaded to The Blue Alliance.
 
 `TBAMedia.raw`
 * Raw Data Provided when parsing JSON returned by the API.
 
-##TBARobotGroup
+## TBARobotGroup
 This class defines a group of `TBARobot` objects.
 
 `TBARobotGroup.raw`
 * Raw Data Provided when parsing JSON returned by the API.
 
-##TBARobot
+## TBARobot
 This class defines an individual FRC Robot and it's associated data.
 
 `TBARobot.raw`
